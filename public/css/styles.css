@@ -1,0 +1,359 @@
+
+:root {
+  --verde-principal:  #444a26;
+  --verde-claro: #e8f5ec;
+  --verde-oscuro: #1e3a28;
+  --verde-acento: #356d38;
+  --blanco: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--verde-claro);
+  color: var(--verde-oscuro);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/*Menu*/
+
+/* Menú base */
+.menu-nav {
+  background-color: var(--verde-principal);
+  padding: 1rem;
+}
+
+#menu-toggle {
+  background: none;
+  border: none;
+  color: var(--blanco);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease-in-out;
+  background-color: var(--verde-principal);
+}
+
+.menu-list li {
+  border-top: 1px solid var(--verde-acento);
+}
+
+.menu-list li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--blanco);
+  text-decoration: none;
+}
+
+.menu-list.show {
+  max-height: 500px; /* Lo suficientemente alto para mostrar todo */
+}
+
+/*Banner*/
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--verde-principal);
+  padding: 60px 20px;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.banner-text h1 strong {
+  color: var(--verde-oscuro);
+}
+
+.banner-logo img {
+  max-width: 400px;
+  height: auto;
+}
+
+/* Inscripciones*/
+.btn-inscribirse {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--verde-acento);
+  color: var(--blanco);
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin-top: 1rem;
+}
+
+.btn-inscribirse:hover {
+  background-color: var(--verde-principal);
+  transform: scale(1.05);
+}
+
+/*Cursado*/
+.cursado {
+  padding: 3rem 1.5rem;
+  background-color: var(--verde-claro);
+  color: var(--verde-oscuro);
+  text-align: center;
+}
+
+.cursado h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--verde-oscuro);
+}
+
+.cursado p {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  font-size: 1.1rem;
+}
+
+.cursado ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cursado ul li {
+  padding: 0.5rem 0;
+  font-size: 1rem;
+}
+
+
+/* ===== Sección Historia ===== */
+.historia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  background-color: var(--verde-claro);
+  color: var(--verde-oscuro);
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.historia-contenido {
+  flex: 1 1 400px;
+  min-width: 300px;
+}
+
+.historia-contenido h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.historia-contenido p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.historia-imagen {
+  flex: 1 1 400px;
+  min-width: 300px;
+}
+
+.historia-imagen img {
+  width: 100%;
+  border-radius: 1rem;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ===== Sección Contacto ===== */
+.contacto {
+  padding: 60px 20px;
+  background-color: var(--blanco);
+  text-align: center;
+}
+
+.contacto h2 {
+  color: var(--verde-principal);
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 20px auto 0;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: none;
+}
+
+.contacto-form button {
+  background-color: var(--verde-principal);
+  color: var(--blanco);
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contacto-form button:hover {
+  background-color: var(--verde-oscuro);
+}
+
+:root {
+  --verde-oscuro: #2e5939;
+  --verde-claro: #f7fdf8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--verde-claro);
+  color: var(--verde-oscuro);
+}
+
+/*Categorias*/
+.categorias {
+  padding: 4rem 2rem;
+  background-color: var(--verde-claro);
+  text-align: center;
+}
+
+.categorias h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--verde-oscuro);
+}
+
+.categoria-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Tarjeta general */
+.categoria-card {
+  width: 90%;
+  max-width: 800px;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+}
+
+/* Zig-zag alternado */
+.categoria-card:nth-child(odd) {
+  align-self: flex-start;
+  margin-left: 1rem;
+}
+
+.categoria-card:nth-child(even) {
+  align-self: flex-end;
+  margin-right: 1rem;
+}
+
+.categoria-card img {
+  width: 40%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+/* Info difuminada blanca */
+.categoria-info {
+  width: 60%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  background: linear-gradient(to left, #ffffff, transparent);
+  color: var(--verde-oscuro);
+  text-align: left;
+}
+
+.categoria-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.categoria-info p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.categoria-card.invertida {
+  flex-direction: row-reverse;
+}
+
+/*whatsapp flotante*/
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* agregamos transform */
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe57;
+  transform: scale(1.15); /* agranda un 15% */
+}
+
+
+.whatsapp-float img {
+  width: 32px;
+  height: 32px;
+  filter: drop-shadow(0 0 1px rgba(0,0,0,0.1));
+}

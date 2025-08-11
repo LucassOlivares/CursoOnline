@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categorías en Zig-Zag</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+
+  <section id="categoria-section" class="categorias" data-aos="fade-up">
+    <h2>Nuestros Cursos Online</h2>
+    <div class="categoria-grid">
+
+      <div class="categoria-card" data-aos="fade-right" data-aos-delay="0">
+        <img src="img/categoria1.jpg" alt="Redes" />
+        <div class="categoria-info">
+          <h3>Redes y Telecomunicaciones</h3>
+          <p>Aprendé los fundamentos del cableado, protocolos y configuración de redes.</p>
+        </div>
+      </div>
+
+      <div class="categoria-card invertida" data-aos="fade-left" data-aos-delay="200">
+        <img src="img/categoria2.jpg" alt="Hardware" />
+        <div class="categoria-info">
+          <h3>Hardware</h3>
+          <p>Identificá y armá componentes esenciales de una PC.</p>
+        </div>
+      </div>
+
+      <div class="categoria-card" data-aos="fade-right" data-aos-delay="400">
+        <img src="img/categoria3.jpg" alt="Programación" />
+        <div class="categoria-info">
+          <h3>Programación</h3>
+          <p>Comenzá a desarrollar soluciones con lógica computacional y lenguajes modernos.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
